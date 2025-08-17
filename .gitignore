@@ -1,0 +1,14 @@
+# IDE files
+.project
+.settings/
+.vscode/
+
+# Maven build files
+target/
+
+# Logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
